@@ -53,3 +53,18 @@ SphereGenerator2 a 3 variables modifiable :
   Nb Méridiens : qui influe sur le nombre de méridiens sur la sphere
   Angle Ouverture : qui influe sur l'angle de la Troncature
 
+# TP2 - Ouverture et sauvegarde de fichiers OFF
+
+## Initialisation du projet
+
+Téléchargez le fichier .zip et ouvrez le via Unity
+Une fois le projet lancé vérifiez d'être dans la scene "TP2", si ce n'est pas le cas vous la trouverez dans 'Assets\Scenes\'
+
+Vérifiez que les gameObject ont leurs scripts associés : 
+
+- GameObject = OFFMeshExport, OFFMeshLoader, OFFMeshProcessor
+
+## Vérifier la bonne exécution des exercices
+
+Regardez dans la console l'exécution de toutes les fonctions de chaque exercice
+
